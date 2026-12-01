@@ -1,41 +1,49 @@
 {
-  "updated": "2026-11-28T04:55:45Z",
+  "updated": "2026-12-01T11:34:00Z",
   "shows": {
     "newshour": {
-      "videoId": "ulzFd0XvWGQ",
-      "title": "PBS News Hour full episode, Nov. 27, 2026",
+      "videoId": "BOHllN188lI",
+      "title": "PBS News Hour full episode, Nov. 30, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "Introduction"
+          "title": "INTRO"
         },
         {
-          "start": 66,
-          "title": "News Wrap: Crews work to restore power after storm"
+          "start": 138,
+          "title": "Power Shift in Spain"
         },
         {
-          "start": 451,
-          "title": "American consumers face pitfalls with 'buy now, pay later'"
+          "start": 311,
+          "title": "News Wrap"
         },
         {
-          "start": 938,
-          "title": "How online gambling is changing the game"
+          "start": 635,
+          "title": "High Stakes"
         },
         {
-          "start": 1402,
-          "title": "Brooks and Capehart on new tariffs and Democratic leadership"
+          "start": 958,
+          "title": "Party Politics"
         },
         {
-          "start": 2175,
-          "title": "Exploring an AI reboot and the ethics that surround it"
+          "start": 1521,
+          "title": "Political Stakes"
         },
         {
-          "start": 2660,
-          "title": "Rachel Maddow on how the DOJ has strayed from its mission"
+          "start": 2004,
+          "title": "Global Hunger"
         },
         {
-          "start": 3120,
-          "title": "A veteran's Brief But Spectacular take on new ways to serve"
+          "start": 2520,
+          "title": "Wheelchair Tennis"
+        },
+        {
+          "start": 2931,
+          "title": "Isamu Noguchi"
+        },
+        {
+          "start": 3269,
+          "title": "Goodnight"
         }
       ]
     },
