@@ -108,7 +108,9 @@ def newest_in_playlist(show):
         page = fetch("https://www.youtube.com/watch?v=" + vid)
         m = re.search(r'"publishDate":"(\d{4})-(\d{2})-(\d{2})', page)
         if not m:
-            raise RuntimeError("publish date not found for " + vid)
+            status = re.search(r'"playabilityStatus":\{"status":"(\w+)"(?:,"reason":"([^"]*)")?', page)
+            raise RuntimeError("publish date not found for %s (page %d bytes, playability %s)" % (
+                vid, len(page), status.groups() if status else "missing"))
         year, month, day = (int(g) for g in m.groups())
         title = "%s full episode, %s %d, %d" % (show["name"], MONTHS[month - 1], day, year)
         if DEBUG:
