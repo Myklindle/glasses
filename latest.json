@@ -1,49 +1,45 @@
 {
-  "updated": "2026-12-01T11:34:00Z",
+  "updated": "2026-12-02T04:46:26Z",
   "shows": {
     "newshour": {
-      "videoId": "BOHllN188lI",
-      "title": "PBS News Hour full episode, Nov. 30, 2026",
+      "videoId": "jLrc_U1Il6c",
+      "title": "PBS News Hour full episode, Dec. 1, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "INTRO"
+          "title": "Introduction"
         },
         {
-          "start": 138,
-          "title": "Power Shift in Spain"
+          "start": 134,
+          "title": "Huang tells Congress he didn't think affair partner was spy"
         },
         {
-          "start": 311,
-          "title": "News Wrap"
+          "start": 597,
+          "title": "News Wrap: Storm brings flash floods to Southern California"
         },
         {
-          "start": 635,
-          "title": "High Stakes"
+          "start": 961,
+          "title": "Israeli opposition leader says bloc ready to form government"
         },
         {
-          "start": 958,
-          "title": "Party Politics"
+          "start": 1102,
+          "title": "Palestinian Americans in West Bank face Israeli attacks"
         },
         {
-          "start": 1521,
-          "title": "Political Stakes"
+          "start": 1580,
+          "title": "Congress passes bill aimed at overhauling energy development"
         },
         {
-          "start": 2004,
-          "title": "Global Hunger"
+          "start": 2036,
+          "title": "Supreme Court to hear challenge to AR-15 bans"
         },
         {
-          "start": 2520,
-          "title": "Wheelchair Tennis"
+          "start": 2357,
+          "title": "Remembering cinema icon Michael Caine and his career"
         },
         {
-          "start": 2931,
-          "title": "Isamu Noguchi"
-        },
-        {
-          "start": 3269,
-          "title": "Goodnight"
+          "start": 3021,
+          "title": "Legendary investor Warren Buffett dies at 96"
         }
       ]
     },
