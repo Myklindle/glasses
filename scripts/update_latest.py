@@ -102,16 +102,29 @@ def videos(node):
 
 
 MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
+def feed_date(playlist, vid):
+    """Publish date (US Pacific, matching the watch page) from the playlist's
+    RSS feed. Used when YouTube serves the runner a bot check instead of the
+    watch page."""
+    from zoneinfo import ZoneInfo
+    xml = fetch("https://www.youtube.com/feeds/videos.xml?playlist_id=" + playlist)
+    for entry in xml.split("<entry>")[1:]:
+        if "<yt:videoId>%s</yt:videoId>" % vid in entry:
+            m = re.search(r"<published>([^<]+)</published>", entry)
+            if m:
+                when = datetime.datetime.fromisoformat(m.group(1))
+                local = when.astimezone(ZoneInfo("America/Los_Angeles"))
+                return local.year, local.month, local.day
+    return None
 def newest_in_playlist(show):
     html = fetch("https://www.youtube.com/playlist?list=" + show["playlist"])
     for vid, _title in videos(initial_data(html)):
         page = fetch("https://www.youtube.com/watch?v=" + vid)
         m = re.search(r'"publishDate":"(\d{4})-(\d{2})-(\d{2})', page)
-        if not m:
-            status = re.search(r'"playabilityStatus":\{"status":"(\w+)"(?:,"reason":"([^"]*)")?', page)
-            raise RuntimeError("publish date not found for %s (page %d bytes, playability %s)" % (
-                vid, len(page), status.groups() if status else "missing"))
-        year, month, day = (int(g) for g in m.groups())
+        date = tuple(int(g) for g in m.groups()) if m else feed_date(show["playlist"], vid)
+        if not date:
+            raise RuntimeError("publish date not found for " + vid)
+        year, month, day = date
         title = "%s full episode, %s %d, %d" % (show["name"], MONTHS[month - 1], day, year)
         if DEBUG:
             print("  playlist top: %s %s" % (vid, title))
