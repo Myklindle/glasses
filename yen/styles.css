@@ -1,0 +1,93 @@
+/* Meta Ray-Ban Display is additive: unlit black adds no light, so the page is
+   black and only bounded surfaces carry light. Layout targets 600 x 600. */
+* { box-sizing: border-box; }
+html {
+  font-size: clamp(15px, 3.4vmin, 22px);
+  inline-size: 100%;
+  block-size: 100%;
+}
+body {
+  margin: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  background: #000;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.2;
+}
+[hidden] { display: none !important; }
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  inline-size: 100%;
+  block-size: 100%;
+  padding: max(0.9rem, 4vmin);
+  overflow: hidden;
+}
+.result {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 0 0 auto;
+}
+.label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #cfcfcf;
+}
+.yen-input {
+  inline-size: 100%;
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  font: inherit;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: #181818;
+  border: 3px solid #6b6b6b;
+  border-radius: 0.8rem;
+}
+.usd {
+  margin: 0.2rem 0 0;
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+.status {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #d6d6d6;
+}
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 0.5rem;
+  flex: 1 1 auto;
+  min-block-size: 0;
+}
+.key {
+  min-block-size: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  background: #181818;
+  border: 3px solid #6b6b6b;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+/* Focus: thick white outline, lighter fill and white border, so selection
+   shows through shape and brightness and not through color alone. */
+.key:focus-visible,
+.key:focus,
+.yen-input:focus-visible,
+.yen-input:focus {
+  outline: 4px solid #fff;
+  outline-offset: 2px;
+  background: #3a3a3a;
+  border-color: #fff;
+}

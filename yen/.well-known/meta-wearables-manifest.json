@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "name": "Yen to USD",
+  "description": "Converts Japanese yen to US dollars.",
+  "appearance": {
+    "theme_color": "#C23B3B",
+    "icon": {
+      "src": "../icons/yen.svg",
+      "type": "monochrome"
+    }
+  }
+}

@@ -3,6 +3,6 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
-    "test": "node --test tests/chapters.test.js"
+    "test": "node --test tests/chapters.test.js tests/convert.test.js"
   }
 }

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Converts Japanese yen to US dollars.">
+  <meta name="application-name" content="Yen to USD">
+  <meta name="mrbd-web-app-capable" content="yes">
+  <title>Yen to USD</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="result" aria-live="polite">
+      <label class="label" for="yen">Yen</label>
+      <input id="yen" class="yen-input" type="text" inputmode="numeric" autocomplete="off" placeholder="¥0" aria-label="Amount in yen">
+      <p id="usd" class="usd">$--</p>
+      <p id="rate" class="status" role="status">Loading rate...</p>
+    </section>
+    <div id="keypad" class="keypad" role="group" aria-label="Keypad"></div>
+  </main>
+  <script src="convert.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
