@@ -1,47 +1,10 @@
 {
-  "updated": "2026-12-02T04:46:26Z",
+  "updated": "2026-12-03T12:00:17Z",
   "shows": {
     "newshour": {
-      "videoId": "jLrc_U1Il6c",
-      "title": "PBS News Hour full episode, Dec. 1, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        },
-        {
-          "start": 134,
-          "title": "Huang tells Congress he didn't think affair partner was spy"
-        },
-        {
-          "start": 597,
-          "title": "News Wrap: Storm brings flash floods to Southern California"
-        },
-        {
-          "start": 961,
-          "title": "Israeli opposition leader says bloc ready to form government"
-        },
-        {
-          "start": 1102,
-          "title": "Palestinian Americans in West Bank face Israeli attacks"
-        },
-        {
-          "start": 1580,
-          "title": "Congress passes bill aimed at overhauling energy development"
-        },
-        {
-          "start": 2036,
-          "title": "Supreme Court to hear challenge to AR-15 bans"
-        },
-        {
-          "start": 2357,
-          "title": "Remembering cinema icon Michael Caine and his career"
-        },
-        {
-          "start": 3021,
-          "title": "Legendary investor Warren Buffett dies at 96"
-        }
-      ]
+      "videoId": "fuU6e8jWpzQ",
+      "title": "PBS News Hour full episode, Dec. 2, 2026",
+      "chapters": []
     },
     "washingtonweek": {
       "videoId": "EDqEztv-PxE",
