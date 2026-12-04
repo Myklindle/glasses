@@ -1,10 +1,47 @@
 {
-  "updated": "2026-12-03T12:00:17Z",
+  "updated": "2026-12-04T07:37:33Z",
   "shows": {
     "newshour": {
-      "videoId": "fuU6e8jWpzQ",
-      "title": "PBS News Hour full episode, Dec. 2, 2026",
-      "chapters": []
+      "videoId": "eMrvezMOoX4",
+      "title": "PBS News Hour full episode, Dec. 3, 2026",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "INTRO"
+        },
+        {
+          "start": 170,
+          "title": "Nvidia CEO grilled over chip smuggling and national security"
+        },
+        {
+          "start": 529,
+          "title": "Huang 'wants to sell more' chips to China, says Sen. Banks"
+        },
+        {
+          "start": 917,
+          "title": "News Wrap"
+        },
+        {
+          "start": 1319,
+          "title": "AI Risks"
+        },
+        {
+          "start": 1691,
+          "title": "Wider War"
+        },
+        {
+          "start": 2153,
+          "title": "The Art of Saving Lives"
+        },
+        {
+          "start": 3021,
+          "title": "Kelp Wanted"
+        },
+        {
+          "start": 3292,
+          "title": "Goodnight"
+        }
+      ]
     },
     "washingtonweek": {
       "videoId": "EDqEztv-PxE",
