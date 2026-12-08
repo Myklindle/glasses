@@ -1,53 +1,45 @@
 {
-  "updated": "2026-12-05T04:41:31Z",
+  "updated": "2026-12-08T08:31:56Z",
   "shows": {
     "newshour": {
-      "videoId": "JLH7FSxCaGI",
-      "title": "PBS News Hour full episode, Dec. 4, 2026",
+      "videoId": "haSgOe5_kB8",
+      "title": "PBS News Hour full episode, Dec. 7, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "INTRO"
+          "title": "Introduction"
         },
         {
-          "start": 148,
-          "title": "Hiring Slowdown"
+          "start": 131,
+          "title": "How friendly fire brought down a U.S. fighter jet near Iran"
         },
         {
-          "start": 540,
-          "title": "News Wrap"
+          "start": 303,
+          "title": "As Eisenkot seeks new government, Netanyahu not giving up"
         },
         {
-          "start": 905,
-          "title": "Trump Agenda"
+          "start": 534,
+          "title": "News Wrap: Supreme Court hears transgender youth case"
         },
         {
-          "start": 1232,
-          "title": "Gaza Flooding"
+          "start": 871,
+          "title": "New Yorkers protest for safer subways after beating death"
         },
         {
-          "start": 1511,
-          "title": "Brooks & Capehart"
+          "start": 1443,
+          "title": "Trump seeks to divert TikTok settlement funds to build arch"
         },
         {
-          "start": 2114,
-          "title": "14th"
+          "start": 1793,
+          "title": "Tamara Keith and Amy Walter on Schumer's retirement plan"
         },
         {
-          "start": 2530,
-          "title": "Settle-In"
+          "start": 2314,
+          "title": "U.S. cuts disrupt HIV treatment, research in South Africa"
         },
         {
-          "start": 2850,
-          "title": "Prescribing Art"
-        },
-        {
-          "start": 3261,
-          "title": "War with Iran"
-        },
-        {
-          "start": 3299,
-          "title": "Promo + Goodnight"
+          "start": 2859,
+          "title": "How Joplin rebuilt stronger and safer after tornado"
         }
       ]
     },
