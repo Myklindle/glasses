@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-08T08:31:56Z",
+  "updated": "2026-12-09T05:13:23Z",
   "shows": {
     "newshour": {
-      "videoId": "haSgOe5_kB8",
-      "title": "PBS News Hour full episode, Dec. 7, 2026",
+      "videoId": "4zU5TX6jUr0",
+      "title": "PBS News Hour full episode, Dec. 8, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "Introduction"
         },
         {
-          "start": 131,
-          "title": "How friendly fire brought down a U.S. fighter jet near Iran"
+          "start": 164,
+          "title": "GOP at odds over how to avoid government shutdown"
         },
         {
-          "start": 303,
-          "title": "As Eisenkot seeks new government, Netanyahu not giving up"
+          "start": 489,
+          "title": "DOJ accuses Chinese CEO of smuggling Nvidia chips into China"
         },
         {
-          "start": 534,
-          "title": "News Wrap: Supreme Court hears transgender youth case"
+          "start": 882,
+          "title": "News Wrap: Ocasio-Cortez announces 2028 bid for Senate"
         },
         {
-          "start": 871,
-          "title": "New Yorkers protest for safer subways after beating death"
+          "start": 1212,
+          "title": "Supreme Court case could make registering to vote harder"
         },
         {
-          "start": 1443,
-          "title": "Trump seeks to divert TikTok settlement funds to build arch"
+          "start": 1760,
+          "title": "Why the cost of building new homes continues to surge"
         },
         {
-          "start": 1793,
-          "title": "Tamara Keith and Amy Walter on Schumer's retirement plan"
+          "start": 2166,
+          "title": "Blue wave gives Democrats new power in state politics"
         },
         {
-          "start": 2314,
-          "title": "U.S. cuts disrupt HIV treatment, research in South Africa"
+          "start": 2460,
+          "title": "Space weapons fuel a new arms race"
         },
         {
-          "start": 2859,
-          "title": "How Joplin rebuilt stronger and safer after tornado"
+          "start": 2885,
+          "title": "Ballet's intense demands drive new focus on dancers' health"
         }
       ]
     },
