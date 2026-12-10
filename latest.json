@@ -1,45 +1,49 @@
 {
-  "updated": "2026-12-09T05:13:23Z",
+  "updated": "2026-12-10T08:05:18Z",
   "shows": {
     "newshour": {
-      "videoId": "4zU5TX6jUr0",
-      "title": "PBS News Hour full episode, Dec. 8, 2026",
+      "videoId": "u7jQO64P0RQ",
+      "title": "PBS News Hour full episode, Dec. 9, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "Introduction"
+          "title": "INTRO"
         },
         {
-          "start": 164,
-          "title": "GOP at odds over how to avoid government shutdown"
+          "start": 156,
+          "title": "Interest Rate Hike"
         },
         {
-          "start": 489,
-          "title": "DOJ accuses Chinese CEO of smuggling Nvidia chips into China"
+          "start": 542,
+          "title": "Houthi Strikes"
         },
         {
-          "start": 882,
-          "title": "News Wrap: Ocasio-Cortez announces 2028 bid for Senate"
+          "start": 708,
+          "title": "News Wrap"
         },
         {
-          "start": 1212,
-          "title": "Supreme Court case could make registering to vote harder"
+          "start": 1068,
+          "title": "Shutdown Showdown"
         },
         {
-          "start": 1760,
-          "title": "Why the cost of building new homes continues to surge"
+          "start": 1482,
+          "title": "Immigration Crackdown"
         },
         {
-          "start": 2166,
-          "title": "Blue wave gives Democrats new power in state politics"
+          "start": 1737,
+          "title": "Deportation Deal"
         },
         {
-          "start": 2460,
-          "title": "Space weapons fuel a new arms race"
+          "start": 2164,
+          "title": "Profits & Presidency"
         },
         {
-          "start": 2885,
-          "title": "Ballet's intense demands drive new focus on dancers' health"
+          "start": 2630,
+          "title": "Crossroads 250"
+        },
+        {
+          "start": 3232,
+          "title": "Goodnight + Promo"
         }
       ]
     },
