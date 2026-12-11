@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-10T08:05:18Z",
+  "updated": "2026-12-11T01:35:24Z",
   "shows": {
     "newshour": {
-      "videoId": "u7jQO64P0RQ",
-      "title": "PBS News Hour full episode, Dec. 9, 2026",
+      "videoId": "jjZVIvOENts",
+      "title": "PBS News Hour full episode, Dec. 10, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "INTRO"
         },
         {
-          "start": 156,
-          "title": "Interest Rate Hike"
+          "start": 161,
+          "title": "Eisenkot ends Netanyahu's rule as Israeli prime minister"
         },
         {
-          "start": 542,
-          "title": "Houthi Strikes"
+          "start": 440,
+          "title": "What Israel's leadership change means for Mideast and U.S."
         },
         {
-          "start": 708,
+          "start": 1006,
+          "title": "High Stakes"
+        },
+        {
+          "start": 1152,
           "title": "News Wrap"
         },
         {
-          "start": 1068,
-          "title": "Shutdown Showdown"
+          "start": 1483,
+          "title": "In the Hot Seat"
         },
         {
-          "start": 1482,
-          "title": "Immigration Crackdown"
+          "start": 1901,
+          "title": "Measles Shots"
         },
         {
-          "start": 1737,
-          "title": "Deportation Deal"
+          "start": 2247,
+          "title": "Data Center Fears"
         },
         {
-          "start": 2164,
-          "title": "Profits & Presidency"
+          "start": 2768,
+          "title": "Best of Books"
         },
         {
-          "start": 2630,
-          "title": "Crossroads 250"
-        },
-        {
-          "start": 3232,
-          "title": "Goodnight + Promo"
+          "start": 3322,
+          "title": "Goodnight"
         }
       ]
     },
