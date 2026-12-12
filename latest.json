@@ -1,65 +1,61 @@
 {
-  "updated": "2026-12-11T01:35:24Z",
+  "updated": "2026-12-12T08:46:59Z",
   "shows": {
     "newshour": {
-      "videoId": "jjZVIvOENts",
-      "title": "PBS News Hour full episode, Dec. 10, 2026",
+      "videoId": "FI-469BYGN8",
+      "title": "PBS News Hour full episode, Dec. 11, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "INTRO"
+          "title": "Introduction"
         },
         {
-          "start": 161,
-          "title": "Eisenkot ends Netanyahu's rule as Israeli prime minister"
+          "start": 165,
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'"
         },
         {
-          "start": 440,
-          "title": "What Israel's leadership change means for Mideast and U.S."
+          "start": 293,
+          "title": "News Wrap: Senate moves forward on bill to avoid shutdown"
         },
         {
-          "start": 1006,
-          "title": "High Stakes"
+          "start": 574,
+          "title": "'Safety needs to catch up': Microsoft head says of AI risks"
         },
         {
-          "start": 1152,
-          "title": "News Wrap"
+          "start": 1173,
+          "title": "What's at stake for world's major economies at G20 summit"
         },
         {
-          "start": 1483,
-          "title": "In the Hot Seat"
+          "start": 1460,
+          "title": "Climate change and U.S. aid cuts push Somalia to the brink"
         },
         {
-          "start": 1901,
-          "title": "Measles Shots"
+          "start": 2027,
+          "title": "Brooks and Atkins Stohr on generational shift in politics"
         },
         {
-          "start": 2247,
-          "title": "Data Center Fears"
+          "start": 2704,
+          "title": "Medical student on his fight for survival on Flydubai flight"
         },
         {
-          "start": 2768,
-          "title": "Best of Books"
-        },
-        {
-          "start": 3322,
-          "title": "Goodnight"
+          "start": 2987,
+          "title": "Nathaniel Philbrick joins Geoff Bennett on 'Settle In'"
         }
       ]
     },
     "washingtonweek": {
-      "videoId": "hzCdd5vCauA",
-      "title": "Washington Week with The Atlantic full episode, Dec. 4, 2026",
+      "videoId": "hr_lyX_87Zk",
+      "title": "Washington Week with The Atlantic full episode, Dec. 11, 2026",
       "chapters": []
     },
     "compasspoints": {
-      "videoId": "y3WfO4cu5f0",
-      "title": "Compass Points full episode, Nov. 20, 2026",
+      "videoId": "ESoXHUm4p0Q",
+      "title": "Compass Points full episode, Dec. 11, 2026",
       "chapters": []
     },
     "horizons": {
-      "videoId": "n-xzE8Q77vs",
-      "title": "Horizons full episode, Nov. 20, 2026",
+      "videoId": "qUSldLntEJE",
+      "title": "Horizons full episode, Dec. 11, 2026",
       "chapters": []
     }
   }
