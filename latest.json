@@ -1,45 +1,41 @@
 {
-  "updated": "2026-12-12T08:46:59Z",
+  "updated": "2026-12-15T15:51:15Z",
   "shows": {
     "newshour": {
-      "videoId": "FI-469BYGN8",
-      "title": "PBS News Hour full episode, Dec. 11, 2026",
+      "videoId": "1jVVms-6TVM",
+      "title": "PBS News Hour full episode, Dec. 14, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "Introduction"
         },
         {
-          "start": 165,
-          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'"
+          "start": 130,
+          "title": "G20 summit begins at Trump's golf resort in Florida"
         },
         {
-          "start": 293,
-          "title": "News Wrap: Senate moves forward on bill to avoid shutdown"
+          "start": 538,
+          "title": "News Wrap: Supreme Court allows classroom Ten Commandments"
         },
         {
-          "start": 574,
-          "title": "'Safety needs to catch up': Microsoft head says of AI risks"
+          "start": 895,
+          "title": "Israel launches Oct. 7 inquiry after Netanyahu's resistance"
         },
         {
-          "start": 1173,
-          "title": "What's at stake for world's major economies at G20 summit"
+          "start": 1265,
+          "title": "Milwaukee attack highlights dangers of anti-Muslim rhetoric"
         },
         {
-          "start": 1460,
-          "title": "Climate change and U.S. aid cuts push Somalia to the brink"
+          "start": 1644,
+          "title": "Namibia's long fight for justice over Germany's genocide"
         },
         {
-          "start": 2027,
-          "title": "Brooks and Atkins Stohr on generational shift in politics"
+          "start": 2181,
+          "title": "Outdated flood maps leave homeowners exposed to hidden risks"
         },
         {
-          "start": 2704,
-          "title": "Medical student on his fight for survival on Flydubai flight"
-        },
-        {
-          "start": 2987,
-          "title": "Nathaniel Philbrick joins Geoff Bennett on 'Settle In'"
+          "start": 2705,
+          "title": "Tamara Keith and Amy Walter on the Republican-led Congress"
         }
       ]
     },
