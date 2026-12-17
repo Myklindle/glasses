@@ -1,43 +1,10 @@
 {
-  "updated": "2026-12-16T07:33:54Z",
+  "updated": "2026-12-17T06:07:28Z",
   "shows": {
     "newshour": {
-      "videoId": "p-38l_bNVxg",
-      "title": "PBS News Hour full episode, Dec. 15, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        },
-        {
-          "start": 169,
-          "title": "G20 ends with divisions over Russia, Ukraine on full display"
-        },
-        {
-          "start": 439,
-          "title": "What Trump's treatment of Russia at G20 signals to the world"
-        },
-        {
-          "start": 916,
-          "title": "News Wrap: Immigration officer charged in Alex Pretti death"
-        },
-        {
-          "start": 1260,
-          "title": "Raimondo says Lutnick unwound chip export safeguards"
-        },
-        {
-          "start": 1663,
-          "title": "Afghanistan's youth bear scars from decades of war"
-        },
-        {
-          "start": 2188,
-          "title": "Ashley Parker joins Amna Nawaz on 'Settle In'"
-        },
-        {
-          "start": 2486,
-          "title": "Diane Rehm on choosing how and when to die"
-        }
-      ]
+      "videoId": "9hYejBWf-uc",
+      "title": "PBS News Hour full episode, Dec. 16, 2026",
+      "chapters": []
     },
     "washingtonweek": {
       "videoId": "hr_lyX_87Zk",
