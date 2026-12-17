@@ -1,10 +1,47 @@
 {
-  "updated": "2026-12-17T06:07:28Z",
+  "updated": "2026-12-17T13:09:32Z",
   "shows": {
     "newshour": {
       "videoId": "9hYejBWf-uc",
       "title": "PBS News Hour full episode, Dec. 16, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "INTRO"
+        },
+        {
+          "start": 140,
+          "title": "Alex Pretti Killing"
+        },
+        {
+          "start": 544,
+          "title": "News Wrap"
+        },
+        {
+          "start": 999,
+          "title": "Trump & Xi"
+        },
+        {
+          "start": 1419,
+          "title": "Farm Bill"
+        },
+        {
+          "start": 1818,
+          "title": "“Naza”"
+        },
+        {
+          "start": 2462,
+          "title": "Crossroads 250"
+        },
+        {
+          "start": 3041,
+          "title": "Brief but Spectacular"
+        },
+        {
+          "start": 3262,
+          "title": "Goodnight"
+        }
+      ]
     },
     "washingtonweek": {
       "videoId": "hr_lyX_87Zk",
