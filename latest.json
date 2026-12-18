@@ -1,44 +1,52 @@
 {
-  "updated": "2026-12-17T18:27:29Z",
+  "updated": "2026-12-18T01:43:12Z",
   "shows": {
     "newshour": {
-      "videoId": "9hYejBWf-uc",
-      "title": "PBS News Hour full episode, Dec. 16, 2026",
+      "videoId": "SMVFCaMMrBs",
+      "title": "PBS News Hour full episode, Dec. 17, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "INTRO"
         },
         {
-          "start": 140,
-          "title": "Alex Pretti Killing"
+          "start": 168,
+          "title": "Congress defies Trump, overriding his Epstein files veto"
         },
         {
-          "start": 544,
+          "start": 347,
+          "title": "Epstein survivor on the fight to make files public"
+        },
+        {
+          "start": 758,
+          "title": "Lutnick grilled over Nvidia chips reaching China"
+        },
+        {
+          "start": 1050,
+          "title": "Sen. Banks: Corporations can't be trusted on chip exports"
+        },
+        {
+          "start": 1418,
+          "title": "Sen. Kim: Lutnick delayed Nvidia probes for financial gain"
+        },
+        {
+          "start": 1827,
           "title": "News Wrap"
         },
         {
-          "start": 999,
-          "title": "Trump & Xi"
+          "start": 2130,
+          "title": "Helping the Children"
         },
         {
-          "start": 1419,
-          "title": "Farm Bill"
+          "start": 2522,
+          "title": "Unaccustomed Earth"
         },
         {
-          "start": 1818,
-          "title": "“Naza”"
+          "start": 3034,
+          "title": "Warming Wonderland"
         },
         {
-          "start": 2462,
-          "title": "Crossroads 250"
-        },
-        {
-          "start": 3041,
-          "title": "Brief but Spectacular"
-        },
-        {
-          "start": 3262,
+          "start": 3307,
           "title": "Goodnight"
         }
       ]
@@ -56,7 +64,12 @@
     "compasspoints": {
       "videoId": "ESoXHUm4p0Q",
       "title": "Compass Points full episode, Dec. 11, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        }
+      ]
     },
     "horizons": {
       "videoId": "qUSldLntEJE",
