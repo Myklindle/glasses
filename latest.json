@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:43:12Z",
+  "updated": "2026-12-18T22:50:25Z",
   "shows": {
     "newshour": {
       "videoId": "SMVFCaMMrBs",
@@ -62,18 +62,13 @@
       ]
     },
     "compasspoints": {
-      "videoId": "ESoXHUm4p0Q",
-      "title": "Compass Points full episode, Dec. 11, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        }
-      ]
+      "videoId": "8NLV2h07YP8",
+      "title": "Compass Points full episode, Dec. 17, 2026",
+      "chapters": []
     },
     "horizons": {
-      "videoId": "qUSldLntEJE",
-      "title": "Horizons full episode, Dec. 11, 2026",
+      "videoId": "aT3MjrWfNYo",
+      "title": "Horizons full episode, Dec. 18, 2026",
       "chapters": []
     }
   }
