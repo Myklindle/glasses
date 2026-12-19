@@ -1,53 +1,41 @@
 {
-  "updated": "2026-12-18T22:50:25Z",
+  "updated": "2026-12-19T01:46:49Z",
   "shows": {
     "newshour": {
-      "videoId": "SMVFCaMMrBs",
-      "title": "PBS News Hour full episode, Dec. 17, 2026",
+      "videoId": "y9Sr5tSjj3Y",
+      "title": "PBS News Hour full episode, Dec. 18, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "INTRO"
         },
         {
-          "start": 168,
-          "title": "Congress defies Trump, overriding his Epstein files veto"
-        },
-        {
-          "start": 347,
-          "title": "Epstein survivor on the fight to make files public"
-        },
-        {
-          "start": 758,
-          "title": "Lutnick grilled over Nvidia chips reaching China"
-        },
-        {
-          "start": 1050,
-          "title": "Sen. Banks: Corporations can't be trusted on chip exports"
-        },
-        {
-          "start": 1418,
-          "title": "Sen. Kim: Lutnick delayed Nvidia probes for financial gain"
-        },
-        {
-          "start": 1827,
+          "start": 149,
           "title": "News Wrap"
         },
         {
-          "start": 2130,
-          "title": "Helping the Children"
+          "start": 522,
+          "title": "Ebola Surge"
         },
         {
-          "start": 2522,
-          "title": "Unaccustomed Earth"
+          "start": 915,
+          "title": "Game Changer"
         },
         {
-          "start": 3034,
-          "title": "Warming Wonderland"
+          "start": 1314,
+          "title": "The Russia Threat"
         },
         {
-          "start": 3307,
-          "title": "Goodnight"
+          "start": 1913,
+          "title": "Brooks & Capehart"
+        },
+        {
+          "start": 2556,
+          "title": "Best in Movies"
+        },
+        {
+          "start": 3028,
+          "title": "Promo + Goodnight"
         }
       ]
     },
@@ -63,8 +51,13 @@
     },
     "compasspoints": {
       "videoId": "8NLV2h07YP8",
-      "title": "Compass Points full episode, Dec. 17, 2026",
-      "chapters": []
+      "title": "Compass Points full episode, Dec. 18, 2026",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        }
+      ]
     },
     "horizons": {
       "videoId": "aT3MjrWfNYo",
