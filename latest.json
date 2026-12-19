@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:46:49Z",
+  "updated": "2026-12-19T07:11:45Z",
   "shows": {
     "newshour": {
       "videoId": "y9Sr5tSjj3Y",
@@ -40,14 +40,9 @@
       ]
     },
     "washingtonweek": {
-      "videoId": "hr_lyX_87Zk",
-      "title": "Washington Week with The Atlantic full episode, Dec. 11, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        }
-      ]
+      "videoId": "TAWPOb5ENMk",
+      "title": "Washington Week with The Atlantic full episode, Dec. 18, 2026",
+      "chapters": []
     },
     "compasspoints": {
       "videoId": "8NLV2h07YP8",
@@ -62,7 +57,16 @@
     "horizons": {
       "videoId": "aT3MjrWfNYo",
       "title": "Horizons full episode, Dec. 18, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "The promise of deextinction"
+        },
+        {
+          "start": 936,
+          "title": "The ethics of restoration"
+        }
+      ]
     }
   }
 }
