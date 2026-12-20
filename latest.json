@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:11:45Z",
+  "updated": "2026-12-20T02:18:17Z",
   "shows": {
     "newshour": {
       "videoId": "y9Sr5tSjj3Y",
@@ -42,7 +42,16 @@
     "washingtonweek": {
       "videoId": "TAWPOb5ENMk",
       "title": "Washington Week with The Atlantic full episode, Dec. 18, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction"
+        },
+        {
+          "start": 813,
+          "title": "Epstein files veto override"
+        }
+      ]
     },
     "compasspoints": {
       "videoId": "8NLV2h07YP8",
