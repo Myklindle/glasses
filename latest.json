@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-20T02:18:17Z",
+  "updated": "2026-12-22T04:07:57Z",
   "shows": {
     "newshour": {
-      "videoId": "y9Sr5tSjj3Y",
-      "title": "PBS News Hour full episode, Dec. 18, 2026",
+      "videoId": "R5boX9nyiIA",
+      "title": "PBS News Hour full episode, Dec. 21, 2026",
       "chapters": [
         {
           "start": 0,
-          "title": "INTRO"
+          "title": "Introduction"
         },
         {
-          "start": 149,
-          "title": "News Wrap"
+          "start": 129,
+          "title": "News Wrap: Weather threatens holiday travel for millions"
         },
         {
-          "start": 522,
-          "title": "Ebola Surge"
+          "start": 492,
+          "title": "Houston mayor pushes back as DOJ sues city over immigration"
         },
         {
-          "start": 915,
-          "title": "Game Changer"
+          "start": 877,
+          "title": "A look at the Iranian island caught in the fight for Hormuz"
         },
         {
-          "start": 1314,
-          "title": "The Russia Threat"
+          "start": 1414,
+          "title": "Johnson reflects on legacy as House Speaker and GOP's losses"
         },
         {
-          "start": 1913,
-          "title": "Brooks & Capehart"
+          "start": 1955,
+          "title": "Amy Walter and Jasmine Wright on Johnson's record as Speaker"
         },
         {
-          "start": 2556,
-          "title": "Best in Movies"
+          "start": 2495,
+          "title": "Why osprey chicks are struggling near the Chesapeake Bay"
         },
         {
-          "start": 3028,
-          "title": "Promo + Goodnight"
+          "start": 3047,
+          "title": "Remembering Frankie Valli's life and iconic musical career"
         }
       ]
     },
