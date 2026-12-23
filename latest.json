@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-22T04:07:57Z",
+  "updated": "2026-12-23T03:20:29Z",
   "shows": {
     "newshour": {
-      "videoId": "R5boX9nyiIA",
-      "title": "PBS News Hour full episode, Dec. 21, 2026",
+      "videoId": "7y-HY0m0lAc",
+      "title": "PBS News Hour full episode, Dec. 22, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "Introduction"
         },
         {
-          "start": 129,
-          "title": "News Wrap: Weather threatens holiday travel for millions"
+          "start": 130,
+          "title": "What's at stake as Israel's Eisenkot meets with Trump"
         },
         {
-          "start": 492,
-          "title": "Houston mayor pushes back as DOJ sues city over immigration"
+          "start": 694,
+          "title": "News Wrap: Winter weather and storms make travel treacherous"
         },
         {
-          "start": 877,
-          "title": "A look at the Iranian island caught in the fight for Hormuz"
+          "start": 1037,
+          "title": "What a new bill to restrict AI chip exports would do"
         },
         {
-          "start": 1414,
-          "title": "Johnson reflects on legacy as House Speaker and GOP's losses"
+          "start": 1456,
+          "title": "Trump's plan to sell Red Cross HQ draws scrutiny"
         },
         {
-          "start": 1955,
-          "title": "Amy Walter and Jasmine Wright on Johnson's record as Speaker"
+          "start": 1833,
+          "title": "Wave of illnesses puts a damper on some holiday celebrations"
         },
         {
-          "start": 2495,
-          "title": "Why osprey chicks are struggling near the Chesapeake Bay"
+          "start": 2349,
+          "title": "Researchers race to save shrinking osprey populations"
         },
         {
-          "start": 3047,
-          "title": "Remembering Frankie Valli's life and iconic musical career"
+          "start": 2806,
+          "title": "Indigenous voices work to tell Route 66's overlooked stories"
         }
       ]
     },
