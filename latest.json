@@ -1,43 +1,10 @@
 {
-  "updated": "2026-12-23T03:20:29Z",
+  "updated": "2026-12-24T02:40:32Z",
   "shows": {
     "newshour": {
-      "videoId": "7y-HY0m0lAc",
-      "title": "PBS News Hour full episode, Dec. 22, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        },
-        {
-          "start": 130,
-          "title": "What's at stake as Israel's Eisenkot meets with Trump"
-        },
-        {
-          "start": 694,
-          "title": "News Wrap: Winter weather and storms make travel treacherous"
-        },
-        {
-          "start": 1037,
-          "title": "What a new bill to restrict AI chip exports would do"
-        },
-        {
-          "start": 1456,
-          "title": "Trump's plan to sell Red Cross HQ draws scrutiny"
-        },
-        {
-          "start": 1833,
-          "title": "Wave of illnesses puts a damper on some holiday celebrations"
-        },
-        {
-          "start": 2349,
-          "title": "Researchers race to save shrinking osprey populations"
-        },
-        {
-          "start": 2806,
-          "title": "Indigenous voices work to tell Route 66's overlooked stories"
-        }
-      ]
+      "videoId": "NUzvdIJYpX8",
+      "title": "PBS News Hour full episode, Dec. 23, 2026",
+      "chapters": []
     },
     "washingtonweek": {
       "videoId": "TAWPOb5ENMk",
