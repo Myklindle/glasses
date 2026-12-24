@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:20:58Z",
+  "updated": "2026-12-24T16:48:59Z",
   "shows": {
     "newshour": {
       "videoId": "NUzvdIJYpX8",
@@ -48,18 +48,9 @@
       ]
     },
     "washingtonweek": {
-      "videoId": "TAWPOb5ENMk",
-      "title": "Washington Week with The Atlantic full episode, Dec. 18, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        },
-        {
-          "start": 813,
-          "title": "Epstein files veto override"
-        }
-      ]
+      "videoId": "5-sUcpG4gfA",
+      "title": "Washington Week with The Atlantic full episode, Dec. 25, 2026",
+      "chapters": []
     },
     "compasspoints": {
       "videoId": "8NLV2h07YP8",
