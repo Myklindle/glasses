@@ -1,10 +1,51 @@
 {
-  "updated": "2026-12-24T02:40:32Z",
+  "updated": "2026-12-24T09:20:58Z",
   "shows": {
     "newshour": {
       "videoId": "NUzvdIJYpX8",
       "title": "PBS News Hour full episode, Dec. 23, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "INTRO"
+        },
+        {
+          "start": 148,
+          "title": "Russian Invasion"
+        },
+        {
+          "start": 360,
+          "title": "News Wrap"
+        },
+        {
+          "start": 596,
+          "title": "Securing the President"
+        },
+        {
+          "start": 962,
+          "title": "Funding Freeze"
+        },
+        {
+          "start": 1316,
+          "title": "The Price You Pay"
+        },
+        {
+          "start": 1809,
+          "title": "Global Elections"
+        },
+        {
+          "start": 2446,
+          "title": "Clint Eastwood 1930-2026"
+        },
+        {
+          "start": 2918,
+          "title": "Settle-In"
+        },
+        {
+          "start": 3290,
+          "title": "Goodnight"
+        }
+      ]
     },
     "washingtonweek": {
       "videoId": "TAWPOb5ENMk",
@@ -31,18 +72,9 @@
       ]
     },
     "horizons": {
-      "videoId": "aT3MjrWfNYo",
-      "title": "Horizons full episode, Dec. 18, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "The promise of deextinction"
-        },
-        {
-          "start": 936,
-          "title": "The ethics of restoration"
-        }
-      ]
+      "videoId": "AsiIya5HanU",
+      "title": "Horizons full episode, Dec. 23, 2026",
+      "chapters": []
     }
   }
 }
