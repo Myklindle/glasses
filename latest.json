@@ -1,48 +1,44 @@
 {
-  "updated": "2026-12-24T21:43:45Z",
+  "updated": "2026-12-25T01:58:22Z",
   "shows": {
     "newshour": {
-      "videoId": "NUzvdIJYpX8",
-      "title": "PBS News Hour full episode, Dec. 23, 2026",
+      "videoId": "6nSNI0Ydeos",
+      "title": "PBS News Hour full episode, Dec. 24, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "INTRO"
         },
         {
-          "start": 148,
-          "title": "Russian Invasion"
-        },
-        {
-          "start": 360,
+          "start": 147,
           "title": "News Wrap"
         },
         {
-          "start": 596,
-          "title": "Securing the President"
+          "start": 476,
+          "title": "Russian Invasion"
         },
         {
-          "start": 962,
-          "title": "Funding Freeze"
+          "start": 973,
+          "title": "Detained Doctor"
         },
         {
-          "start": 1316,
-          "title": "The Price You Pay"
+          "start": 1365,
+          "title": "Hemp Ban"
         },
         {
-          "start": 1809,
-          "title": "Global Elections"
+          "start": 1859,
+          "title": "Joy Is a Risk Worth Taking"
         },
         {
-          "start": 2446,
-          "title": "Clint Eastwood 1930-2026"
+          "start": 2380,
+          "title": "Best of Books"
         },
         {
-          "start": 2918,
-          "title": "Settle-In"
+          "start": 2944,
+          "title": "Sticky Subject"
         },
         {
-          "start": 3290,
+          "start": 3323,
           "title": "Goodnight"
         }
       ]
