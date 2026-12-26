@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:12:53Z",
+  "updated": "2026-12-26T14:15:55Z",
   "shows": {
     "newshour": {
       "videoId": "QbB2HZ6TW1k",
@@ -43,7 +43,20 @@
     "compasspoints": {
       "videoId": "RMViH75PhCI",
       "title": "Compass Points full episode, Dec. 25, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Program introduction"
+        },
+        {
+          "start": 272,
+          "title": "Joining the Guard"
+        },
+        {
+          "start": 720,
+          "title": "A suicide mission"
+        }
+      ]
     },
     "horizons": {
       "videoId": "AsiIya5HanU",
