@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-29T03:42:54Z",
+  "updated": "2026-12-30T00:57:05Z",
   "shows": {
     "newshour": {
-      "videoId": "hExKi27pmwo",
-      "title": "PBS News Hour full episode, Dec. 28, 2026",
+      "videoId": "3QEt_pWOyzQ",
+      "title": "PBS News Hour full episode, Dec. 29, 2026",
       "chapters": [
         {
           "start": 0,
           "title": "Introduction"
         },
         {
-          "start": 148,
-          "title": "Trump defends Cuba strikes, but critics question threat"
+          "start": 137,
+          "title": "U.S. defends Cuba strikes amid international criticism at UN"
         },
         {
-          "start": 461,
-          "title": "Cuba experts weigh in on U.S. strikes and island's future"
+          "start": 392,
+          "title": "Experts assess fallout and stakes of U.S. strikes on Cuba"
         },
         {
-          "start": 954,
-          "title": "News Wrap: Powerful nor'easter batters East Coast"
+          "start": 857,
+          "title": "What the U.S. demanded from Cuba before launching attacks"
         },
         {
-          "start": 1342,
-          "title": "How Syria is rebuilding 2 years after Assad's fall"
+          "start": 1142,
+          "title": "News Wrap: Russia intensifies attacks ahead of ceasefire"
         },
         {
-          "start": 1747,
-          "title": "Meet the new class of veterans ready to serve in Congress"
+          "start": 1487,
+          "title": "U.S. deportees overpower guards and escape plane in Ecuador"
         },
         {
-          "start": 2059,
-          "title": "Tamara Keith and Amy Walter on Trump's foreign policy focus"
+          "start": 1847,
+          "title": "Doctor accused of giving risky medicines to pregnant women"
         },
         {
-          "start": 2477,
-          "title": "Wheelchair users fight for the right to repair their devices"
+          "start": 2297,
+          "title": "Inside the community that gives adults with autism a home"
         },
         {
-          "start": 3041,
-          "title": "Electric ferries could be next wave of clean transportation"
+          "start": 2837,
+          "title": "‘Paradiso 17’ explores Palestinian displacement and exile"
         }
       ]
     },
