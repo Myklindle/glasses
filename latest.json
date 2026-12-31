@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:55:05Z",
+  "updated": "2026-12-31T16:53:11Z",
   "shows": {
     "newshour": {
       "videoId": "X03G0IzRiNA",
@@ -68,18 +68,9 @@
       ]
     },
     "horizons": {
-      "videoId": "AsiIya5HanU",
-      "title": "Horizons full episode, Dec. 25, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction to AI"
-        },
-        {
-          "start": 242,
-          "title": "Achievements and breakthroughs"
-        }
-      ]
+      "videoId": "uBVWQ_vJlU8",
+      "title": "Horizons full episode, Dec. 30, 2026",
+      "chapters": []
     }
   }
 }
