@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30T00:57:05Z",
+  "updated": "2026-12-31T01:55:05Z",
   "shows": {
     "newshour": {
-      "videoId": "3QEt_pWOyzQ",
-      "title": "PBS News Hour full episode, Dec. 29, 2026",
+      "videoId": "X03G0IzRiNA",
+      "title": "PBS News Hour full episode, Dec. 30, 2026",
       "chapters": [
         {
           "start": 0,
@@ -11,35 +11,31 @@
         },
         {
           "start": 137,
-          "title": "U.S. defends Cuba strikes amid international criticism at UN"
+          "title": "What makes this week's storms in California so dangerous"
         },
         {
-          "start": 392,
-          "title": "Experts assess fallout and stakes of U.S. strikes on Cuba"
+          "start": 561,
+          "title": "Global criticism grows after U.S. strikes on Cuba"
         },
         {
-          "start": 857,
-          "title": "What the U.S. demanded from Cuba before launching attacks"
+          "start": 756,
+          "title": "Inside Cuba, reporter describes reaction to U.S. strikes"
         },
         {
-          "start": 1142,
-          "title": "News Wrap: Russia intensifies attacks ahead of ceasefire"
+          "start": 1061,
+          "title": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire"
         },
         {
-          "start": 1487,
-          "title": "U.S. deportees overpower guards and escape plane in Ecuador"
+          "start": 1437,
+          "title": "Guterres reflects on leading UN and challenges that remain"
         },
         {
-          "start": 1847,
-          "title": "Doctor accused of giving risky medicines to pregnant women"
+          "start": 1946,
+          "title": "Parents help create new home for adults with profound autism"
         },
         {
-          "start": 2297,
-          "title": "Inside the community that gives adults with autism a home"
-        },
-        {
-          "start": 2837,
-          "title": "‘Paradiso 17’ explores Palestinian displacement and exile"
+          "start": 2676,
+          "title": "Why the Constitution is so difficult to amend"
         }
       ]
     },
