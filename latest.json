@@ -1,43 +1,10 @@
 {
-  "updated": "2026-12-31T22:25:21Z",
+  "updated": "2027-01-01T03:09:33Z",
   "shows": {
     "newshour": {
-      "videoId": "X03G0IzRiNA",
-      "title": "PBS News Hour full episode, Dec. 30, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        },
-        {
-          "start": 137,
-          "title": "What makes this week's storms in California so dangerous"
-        },
-        {
-          "start": 561,
-          "title": "Global criticism grows after U.S. strikes on Cuba"
-        },
-        {
-          "start": 756,
-          "title": "Inside Cuba, reporter describes reaction to U.S. strikes"
-        },
-        {
-          "start": 1061,
-          "title": "News Wrap: Ukraine, Russia swap prisoners ahead of ceasefire"
-        },
-        {
-          "start": 1437,
-          "title": "Guterres reflects on leading UN and challenges that remain"
-        },
-        {
-          "start": 1946,
-          "title": "Parents help create new home for adults with profound autism"
-        },
-        {
-          "start": 2676,
-          "title": "Why the Constitution is so difficult to amend"
-        }
-      ]
+      "videoId": "MoYZgpRffQI",
+      "title": "PBS News Hour full episode, Dec. 31, 2026",
+      "chapters": []
     },
     "washingtonweek": {
       "videoId": "5-sUcpG4gfA",
