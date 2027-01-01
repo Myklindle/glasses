@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:08:50Z",
+  "updated": "2027-01-01T18:52:41Z",
   "shows": {
     "newshour": {
       "videoId": "MoYZgpRffQI",
@@ -48,14 +48,9 @@
       ]
     },
     "washingtonweek": {
-      "videoId": "5-sUcpG4gfA",
-      "title": "Washington Week with The Atlantic full episode, Dec. 25, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "Introduction"
-        }
-      ]
+      "videoId": "EoWLhapNH3w",
+      "title": "Washington Week with The Atlantic full episode, Dec. 31, 2026",
+      "chapters": []
     },
     "compasspoints": {
       "videoId": "ZY1dq5iIj8g",
