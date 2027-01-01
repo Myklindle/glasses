@@ -1,10 +1,51 @@
 {
-  "updated": "2027-01-01T03:09:33Z",
+  "updated": "2027-01-01T11:08:50Z",
   "shows": {
     "newshour": {
       "videoId": "MoYZgpRffQI",
       "title": "PBS News Hour full episode, Dec. 31, 2026",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "INTRO"
+        },
+        {
+          "start": 127,
+          "title": "AI Warnings"
+        },
+        {
+          "start": 427,
+          "title": "News Wrap"
+        },
+        {
+          "start": 849,
+          "title": "Housing Discrimination"
+        },
+        {
+          "start": 1323,
+          "title": "Fabricated Findings"
+        },
+        {
+          "start": 1704,
+          "title": "Healing through Art"
+        },
+        {
+          "start": 1993,
+          "title": "Settle-In"
+        },
+        {
+          "start": 2366,
+          "title": "Year in Photos"
+        },
+        {
+          "start": 2809,
+          "title": "Best in Movies"
+        },
+        {
+          "start": 3285,
+          "title": "Goodnight"
+        }
+      ]
     },
     "washingtonweek": {
       "videoId": "5-sUcpG4gfA",
