@@ -1,55 +1,14 @@
 {
-  "updated": "2027-01-01T18:52:41Z",
+  "updated": "2027-01-02T00:23:14Z",
   "shows": {
     "newshour": {
-      "videoId": "MoYZgpRffQI",
-      "title": "PBS News Hour full episode, Dec. 31, 2026",
-      "chapters": [
-        {
-          "start": 0,
-          "title": "INTRO"
-        },
-        {
-          "start": 127,
-          "title": "AI Warnings"
-        },
-        {
-          "start": 427,
-          "title": "News Wrap"
-        },
-        {
-          "start": 849,
-          "title": "Housing Discrimination"
-        },
-        {
-          "start": 1323,
-          "title": "Fabricated Findings"
-        },
-        {
-          "start": 1704,
-          "title": "Healing through Art"
-        },
-        {
-          "start": 1993,
-          "title": "Settle-In"
-        },
-        {
-          "start": 2366,
-          "title": "Year in Photos"
-        },
-        {
-          "start": 2809,
-          "title": "Best in Movies"
-        },
-        {
-          "start": 3285,
-          "title": "Goodnight"
-        }
-      ]
+      "videoId": "bhOXpjzb2mg",
+      "title": "PBS News Hour full episode, Jan. 1, 2027",
+      "chapters": []
     },
     "washingtonweek": {
       "videoId": "EoWLhapNH3w",
-      "title": "Washington Week with The Atlantic full episode, Dec. 31, 2026",
+      "title": "Washington Week with The Atlantic full episode, Jan. 1, 2027",
       "chapters": []
     },
     "compasspoints": {
