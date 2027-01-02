@@ -1,15 +1,69 @@
 {
-  "updated": "2027-01-02T00:23:14Z",
+  "updated": "2027-01-02T06:59:37Z",
   "shows": {
     "newshour": {
       "videoId": "bhOXpjzb2mg",
       "title": "PBS News Hour full episode, Jan. 1, 2027",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "INTRO"
+        },
+        {
+          "start": 144,
+          "title": "California Storms"
+        },
+        {
+          "start": 355,
+          "title": "News Wrap"
+        },
+        {
+          "start": 712,
+          "title": "College Sports Act"
+        },
+        {
+          "start": 1125,
+          "title": "New Congress"
+        },
+        {
+          "start": 1466,
+          "title": "Brooks & Capehart"
+        },
+        {
+          "start": 2093,
+          "title": "Capital Makeover"
+        },
+        {
+          "start": 2486,
+          "title": "Here Comes the Sun"
+        },
+        {
+          "start": 2707,
+          "title": "New Strikes on Iran"
+        },
+        {
+          "start": 3044,
+          "title": "Promo + Goodnight"
+        }
+      ]
     },
     "washingtonweek": {
       "videoId": "EoWLhapNH3w",
       "title": "Washington Week with The Atlantic full episode, Jan. 1, 2027",
-      "chapters": []
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction to the GOP crisis"
+        },
+        {
+          "start": 150,
+          "title": "Founding The Dispatch and Fox"
+        },
+        {
+          "start": 1038,
+          "title": "JD Vance and the new right"
+        }
+      ]
     },
     "compasspoints": {
       "videoId": "ZY1dq5iIj8g",
